@@ -1,0 +1,6 @@
+{
+    "name": "project123/backend",
+    "require": {
+        "firebase/php-jwt": "^6.11"
+    }
+}
